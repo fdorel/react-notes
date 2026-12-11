@@ -15,7 +15,7 @@ class App extends Component {
       return todo.id !== id
     });
     this.setState({
-      todos
+      
     })
   };
 
